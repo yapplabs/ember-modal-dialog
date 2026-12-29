@@ -1,5 +1,5 @@
 import Component from '@glimmer/component';
-import { inject as service } from '@ember/service';
+import { service } from '@ember/service';
 import { dasherize } from '../utils/string-utils';
 import { typeOf } from '@ember/utils';
 import { assert, warn } from '@ember/debug';
